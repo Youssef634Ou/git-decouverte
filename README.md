@@ -4,7 +4,7 @@ Mon premier projet avec Git.
 J'apprends à utiliser Git et GitHub.
 # Présentation
 
-Bonjour, je m'appelle Youssef.
+Je suis étudiant en cybersécurité.
 
 Je suis diplômé en Infrastructure Digitale, option Cybersécurité.
 
